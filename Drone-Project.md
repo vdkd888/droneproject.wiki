@@ -40,7 +40,7 @@
 ## System Overview
 ![](http://s3.postimg.org/6gyjf1orn/Sys_Over.png)
 ## Flightpath Configurations
-![](http://s2.postimg.org/hx1ve4a2x/Flightpath_Config.png)
+![](http://s11.postimg.org/yhhlyfnr7/Flightpath_Config.png)
 
 ## Project Status
 
@@ -67,7 +67,7 @@
 ## Ultrasonic System Software
 
 - The Sketch once uploaded onto the Ardunio Prints the direction the drone will travel or functions it completes depending on the spatial environment (Forward F, Right R, Left L, Stop S etc.)
-![](http://s12.postimg.org/wjl1uppx9/flowchart1.png)
+![](http://s30.postimg.org/5z6z4pj01/flowchart1.png)
 ![](http://s30.postimg.org/4pr2p91td/table.png)
 - There are two sketches availble:
 - Sketch 1: Continuously prints data to the drone
@@ -76,7 +76,7 @@
 
 ## Command Script
 - This defines the drone functions using the API and tells the drone where to navigate to depending on the data received from the ultrasonic system
-![](http://s24.postimg.org/8wnclu01x/flowchart2.png)
+![](http://s9.postimg.org/eh0xldxsv/flowchart2.png)
 
 ## Configurations
 - Sensors positioned Front, Left, Right and on the Top
