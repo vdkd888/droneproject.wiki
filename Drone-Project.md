@@ -6,7 +6,7 @@
 - I decided to make it Open Source so that anyone can build it and hopefully improve the system!
 
 ### Picture of the Drone System
-![](http://s1.postimg.org/ifhv0i2m7/finalproject.png)
+![](http://s2.postimg.org/qowbogt8p/finalproject.png)
 
 ## Video Links
 
