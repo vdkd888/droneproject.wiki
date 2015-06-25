@@ -68,9 +68,9 @@
 
 - The Sketch once uploaded onto the Ardunio Prints the direction the drone will travel or functions it completes depending on the spatial environment (Forward F, Right R, Left L, Stop S etc.)
 
-![](http://s30.postimg.org/5z6z4pj01/flowchart1.png)
+![](http://s8.postimg.org/yg0ox6c05/flowchart1.png)
 ![](http://s30.postimg.org/4pr2p91td/table.png)
-- There are two sketches availble:
+- There are two sketches available:
 - Sketch 1: Continuously prints data to the drone
 - Sketch 2: Only prints new data if it differs from the current data (This method takes up less memory)
 - Note: You should upload a sketch to just the ultrasonic system (not connected to the drone) and block the sensors to see what the data output is. This way you can better understand how it works and test it
